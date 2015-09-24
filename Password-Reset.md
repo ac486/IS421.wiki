@@ -1,0 +1,1 @@
+This page will allow for users to retrieve their forgotten password
