@@ -1,0 +1,1 @@
+This page allows for administrators to see a list of registered users.
