@@ -1,1 +1,1 @@
-This page will be fore guests to register for an account to access the website
+This page will be for guests to register for an account to access the website
