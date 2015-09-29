@@ -5,5 +5,3 @@
 ![](https://drive.google.com/open?id=0B2S6Ul6AKtIabUVoalBwMnRoTWs)
 
 ![](https://drive.google.com/open?id=0B2S6Ul6AKtIaVGVIWnhpc3dQOGc)
-
-<img src='https://drive.google.com/open?id=0B2S6Ul6AKtIaMkhwVTBpUjcySEk'>
