@@ -9,7 +9,7 @@ And he/she forgets his/her password,
 When he/she attempts to log in with the incorrect password,
 Then the website will deny the user access
 And be redirected to log in again
-<br>
+<br><br>
 Scenario 4: Successful Signon
 Given that the user inputs the correct username and password
 When the user clicks on “sign in”
