@@ -1,3 +1,4 @@
+This page will allow for users to retrieve their forgotten password
 <h1> User Story </h1>
 
 As an Account Owner, I can retrieve my forgotten password with my email so that I can access my account. 
