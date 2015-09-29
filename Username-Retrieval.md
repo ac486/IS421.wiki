@@ -1,7 +1,8 @@
 This page will allow users to retrieve their forgotten usernames
 
 <h1> User Story <h1>
-asdf
+
+As an Account Owner, I can retrieve my forgotten username by email so that I can access my account. 
 
 <h2>Scenarios</h2>
 Scenario 5: Retrieve Username
