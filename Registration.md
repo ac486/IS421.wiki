@@ -5,9 +5,5 @@ This page will be fore guests to register for an account to access the website
 As a Guest, I can access the homepage and register for an account so that I can access the website.  
 
 <h2>Scenarios</h2>
-Scenario 3: Create Account
-Given that the user has no account
-And he/she has a email account
-When the user clicks on “Register for an account link”
-Then the website will bring the user to the registration form
-And the user will create an account for log in. 
+Scenario 1: Create Account<br>
+Given that the user has no account and he/she has an email account, then when the user clicks on “Register for an account link,” the website will bring the user to the registration form and he/she can create an account for log in. 
