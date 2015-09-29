@@ -4,7 +4,7 @@ This page will allow users to retrieve their forgotten usernames
 
 asdf
 
-<h2>Scenarios<h2>
+<h2>Scenarios</h2>
 Scenario 5: Retrieve Username
 Given that the user has an account
 And he/she cannot remember their username
