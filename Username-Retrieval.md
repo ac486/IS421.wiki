@@ -1,7 +1,6 @@
 This page will allow users to retrieve their forgotten usernames
 
 <h1> User Story <h1>
-
 asdf
 
 <h2>Scenarios</h2>
