@@ -10,4 +10,4 @@ Scenario 1: Administrative Takeover<br>
 Given that the admin has administrative power and they are helping a user, when they scroll through the list of users they can log in as the specific user and diagnose/troubleshoot issues
 <br><br>
 Scenario 2: Granting Administrative Access<br>
-given that the admin has administrative power and the user they want to promote is trusted, he/she may click off their name on the user list and change their authority. 
+Given that the admin has administrative power and the user they want to promote is trusted, he/she may check off their name on the user list and change their authority. 
