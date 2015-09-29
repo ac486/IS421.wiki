@@ -1,8 +1,8 @@
-As a Guest, I can access the homepage and register for an account so that I can access the website.  
+This page will be fore guests to register for an account to access the website
 
 <h1>User Story</h1>
 
-asdf
+As a Guest, I can access the homepage and register for an account so that I can access the website.  
 
 <h2>Scenarios</h2>
 Scenario 3: Create Account
