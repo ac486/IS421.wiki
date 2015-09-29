@@ -1,1 +1,1 @@
-This page will be for guests to register for an account to access the website
+As a Guest, I can access the homepage and register for an account so that I can access the website.  
