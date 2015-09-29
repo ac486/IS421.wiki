@@ -1,7 +1,7 @@
 This page will be the main homescreen for all users who log into the site
 
 <h1>User Story</h1>
-asdf
+As an Account Owner, after successfully logging on to the website, I am brought to the dashboard of the website.
 
 <h2>Scenarios</h2>
 Scenario 4: Successful Signon
