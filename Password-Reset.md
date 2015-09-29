@@ -1,8 +1,6 @@
-As an Account Owner, I can retrieve my forgotten password with my email so that I can access my account. 
-
 <h1> User Story </h1>
 
-asdfasdfasdf
+As an Account Owner, I can retrieve my forgotten password with my email so that I can access my account. 
 
 <h2> Scenarios </h2>
 
