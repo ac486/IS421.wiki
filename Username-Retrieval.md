@@ -5,9 +5,5 @@ This page will allow users to retrieve their forgotten usernames
 As an Account Owner, I can retrieve my forgotten username by email so that I can access my account. 
 
 <h2>Scenarios</h2>
-Scenario 5: Retrieve Username
-Given that the user has an account
-And he/she cannot remember their username
-When he/she clicks on “Forgot Username?” link
-The Website will bring the user to the the forgotten user form
-The user will receive their user through email
+Scenario 5: Retrieve Username<br>
+Given that the user has an account and he/she cannot remember their username, when he/she clicks on “Forgot Username?” link, the website will bring the user to the the 'forgotten user' form and he/she will receive their username through email
