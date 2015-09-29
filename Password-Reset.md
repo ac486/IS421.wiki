@@ -6,9 +6,9 @@ asdfasdfasdf
 
 <h2> Scenarios </h2>
 
-Scenario 1: Wrong password
+Scenario 1: Forgotten Password
 Given that the user has an account,
 And he/she forgets his/her password,
-When he/she attempts to log in with the incorrect password,
-Then the website will deny the user access
-And be redirected to log in again
+When he/she clicks on “Forgot password?” link
+The website will bring the user to the forgotten password form
+And the user will retrieve their password by email. 
