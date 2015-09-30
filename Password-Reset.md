@@ -7,3 +7,6 @@ As an Account Owner, I can retrieve my forgotten password with my email so that 
 
 Scenario 1: Forgotten Password<br>
 Given that the user has an account, and he/she forgets his/her password, when he/she clicks on “Forgot password?” link, the website will bring the user to the forgotten password form and the user will retrieve their password by email. 
+
+<h1>Wireframe</h1>
+![](https://github.com/ac486/IS421/raw/master/Screenshot%202015-09-29%2018.22.17.png)
