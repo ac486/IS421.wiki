@@ -7,3 +7,6 @@ As a Guest, I can access the homepage and register for an account so that I can 
 <h2>Scenarios</h2>
 Scenario 1: Create Account<br>
 Given that the user has no account and he/she has an email account, then when the user clicks on “Register for an account link,” the website will bring the user to the registration form and he/she can create an account for log in. 
+
+<h1>Wireframe<h1>
+![](https://github.com/ac486/IS421/raw/master/Screenshot%202015-09-29%2018.21.42.png)
