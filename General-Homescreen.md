@@ -5,4 +5,7 @@ As any user (registered or guest), I can visit this default page by site address
 
 <h2>Scenarios</h2>
 Scenario: Site visit<br>
-Given that the user types in the site address correctly he/she will be created be greeted by the general homepage in which he/she may choose to either log in or register for an account 
+Given that the user types in the site address correctly he/she will be created be greeted by the general homepage in which he/she may choose to either log in or register for an account
+
+<h2>Wireframe</h2>
+![](https://github.com/ac486/IS421/raw/master/Screenshot%202015-09-29%2018.20.55.png) 
