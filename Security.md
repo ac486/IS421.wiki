@@ -1,4 +1,4 @@
-<h1>Honey Pot<h1>
+<h1>Honey Pot</h1>
 Will have an empty hidden field
 
 <h1>Password Requirements</h1>
