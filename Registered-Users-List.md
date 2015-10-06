@@ -5,6 +5,8 @@ As an Admin, I can see a list of registered users, so that I can log in as their
 
 As an Admin, I can see a list of registered users, so that I can grant a user administrative access. 
 
+As an Admin, I can see a list of registered users, so that I can delete and/or edit the users account
+
 <h2>Scenarios</h2>
 Scenario 1: Administrative Takeover<br>
 Given that the admin has administrative power and they are helping a user, when they scroll through the list of users they can log in as the specific user and diagnose/troubleshoot issues
