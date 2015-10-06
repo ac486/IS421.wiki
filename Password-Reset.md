@@ -10,3 +10,6 @@ Given that the user has an account, and he/she forgets his/her password, when he
 
 <h1>Wireframe</h1>
 ![](https://github.com/ac486/IS421/blob/master/public/img/password-reset.png)
+
+<h1>Flowchart</h1>
+![](https://github.com/ac486/IS421/blob/master/public/flows/ForgotPassword.jpg?raw=true)
