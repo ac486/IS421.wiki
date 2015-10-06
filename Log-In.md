@@ -10,4 +10,4 @@ Scenario 2: Successful Signon<br>
 Given that the user inputs the correct username and password, when the user clicks on “sign in,” the website will bring the user to the dashboard to his/her account
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/raw/master/Screenshot%202015-09-29%2018.21.27.png)
+![](https://github.com/ac486/IS421/blob/master/public/img/login.png
