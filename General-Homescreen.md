@@ -8,4 +8,4 @@ Scenario: Site visit<br>
 Given that the user types in the site address correctly he/she will be created be greeted by the general homepage in which he/she may choose to either log in or register for an account
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/raw/master/Screenshot%202015-09-29%2018.20.55.png) 
+![](https://github.com/ac486/IS421/blob/master/public/img/dashboard.png) 
