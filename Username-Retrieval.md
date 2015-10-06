@@ -7,3 +7,5 @@ As an Account Owner, I can retrieve my forgotten username by email so that I can
 <h2>Scenarios</h2>
 Scenario 1: Retrieve Username<br>
 Given that the user has an account and he/she cannot remember their username, when he/she clicks on “Forgot Username?” link, the website will bring the user to the the 'forgotten user' form and he/she will receive their username through email
+
+![](https://github.com/ac486/IS421/blob/master/public/img/username-reset.png)
