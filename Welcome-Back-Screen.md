@@ -6,3 +6,6 @@ As an Account Owner, after successfully logging on to the website, I am brought 
 <h2>Scenarios</h2>
 Scenario 1: Successful Signon<br>
 Given that the user inputs the correct username and password. When the user clicks on “sign in,” the website will bring the user to the dashboard of his/her account
+
+<h1>Wireframe</h1>
+![](https://github.com/ac486/IS421/blob/master/public/img/dashboard.png?raw=true)
