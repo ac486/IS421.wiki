@@ -9,3 +9,6 @@ Given that the user types in the site address correctly he/she will be created b
 
 <h1>Wireframe</h1>
 ![](https://github.com/ac486/IS421/blob/master/public/img/dashboard.png) 
+
+<h1>Flowchart</h1>
+![](https://github.com/ac486/IS421/blob/master/public/flows/Generalflowchart.jpg?raw=true)
