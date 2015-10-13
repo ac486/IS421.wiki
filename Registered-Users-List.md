@@ -14,4 +14,5 @@ Given that the admin has administrative power and they are helping a user, when 
 Scenario 2: Granting Administrative Access<br>
 Given that the admin has administrative power and the user they want to promote is trusted, he/she may check off their name on the user list and change their authority. 
 
+<h1>Wireframe</h1>
 ![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/admin.png?raw=true)
