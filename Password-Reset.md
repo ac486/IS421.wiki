@@ -9,7 +9,7 @@ Scenario 1: Forgotten Password<br>
 Given that the user has an account, and he/she forgets his/her password, when he/she clicks on “Forgot password?” link, the website will bring the user to the forgotten password form and the user will retrieve their password by email. 
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/blob/master/v1/public/img/password-reset.png)
+![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/reset-password.png?raw=true)
 
 <h1>Flowchart</h1>
 ![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/forgot-username.png?raw=true)
