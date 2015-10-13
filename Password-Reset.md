@@ -12,4 +12,4 @@ Given that the user has an account, and he/she forgets his/her password, when he
 ![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/reset-password.png?raw=true)
 
 <h1>Flowchart</h1>
-![](https://github.com/ac486/IS421/blob/master/v1/public/flows/ForgotPassword.jpg?raw=true)
+![](https://github.com/ac486/IS421/blob/master/public/flows/ForgotPassword.jpg?raw=true)
