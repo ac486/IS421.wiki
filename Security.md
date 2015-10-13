@@ -9,8 +9,3 @@ The passwords will be protected by a hashing algorithm. Each password will have 
 
 Minimum of at least 6 characters will be required from the user. 
 
-
-<h1>Technology</h1>
-AngularJS
-NodeJs
-Bootstrap 
