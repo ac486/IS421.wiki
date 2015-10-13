@@ -1,3 +1,6 @@
+<h1>CSRF</h1>
+Cross-Site Request Forgery is the main issue to be dealt with in securing the site. Prevention of malicious scripts from accessing the site will include the hidden form field honey pot method as well as hashed password authentication.
+
 <h1>Honey Pot</h1>
 The Honey Pot system will include tricking scripts and other non-human entity from attacking the site. The registration form will include an extra form field that is invisible to the normal user. If scripts and other bots are scanning the site for form fields to fill out, this null field will be activated and the registration will be canceled out.  
 
@@ -6,7 +9,6 @@ The passwords will be protected by a hashing algorithm. Each password will have 
 
 Minimum of at least 6 characters will be required from the user. 
 
-<h1>CSRF</h1>
 
 <h1>Technology</h1>
 AngularJS
