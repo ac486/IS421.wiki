@@ -12,7 +12,7 @@ Given that the user has an account, and he/she decides to update information, he
 <br><br>
 Scenario 2: Change Password<br>
 Given that the user had an account, and would like to change their password, he/she may click on the profile button, enter current password and enter a new one following minimum requirements.
-<br><br.
+<br><br>
 Scenario 3: Administrative Change<br>
 Given that the admin has taken over the users account remotely and in the event that they are troubleshooting a user account, he or she may be able to edit the users information for them with the profile button. This can still be done through the admin's side with the registered users list. 
 
