@@ -8,10 +8,10 @@ Users will have set permissions as to how they can interact with the lists such 
 Notifications can be sent out by email so that users who do not frequent the site will be able to stay up to date with a project. 
 
 <h3>Specifications:</h3>
-3 column to-do list
+3 column to-do list:
 <ol><li>stuff people ask you to do</li>
 <li>work in progress</li>
 <li>stuff thats done</li></ol>
 
-possibly use pubsub
+Use pubsub:
 when someone marks assignment as done, everyone subscribed to the channel will be notified of completion
