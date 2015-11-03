@@ -9,9 +9,9 @@ Notifications can be sent out by email so that users who do not frequent the sit
 
 Specification:
 3 column to-do list
-<ol>stuff people ask you to do
-work in progress
-stuff thats done</ol>
+<ol><li>stuff people ask you to do</li>
+<li>work in progress</li>
+<li>stuff thats done</li></ol>
 
 possibly use pubsub
 when someone marks assignment as done, everyone subscribed to the channel will be notified of completion
