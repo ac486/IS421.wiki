@@ -1,5 +1,3 @@
-Pending Approval...
-
 <h1>To-Do List</h1>
 Our project idea will be a reminder/to-do list system. This will be similar to trello but more organized and team oriented. 
 
@@ -8,3 +6,12 @@ A user will be able to create a new group in which they can invite other users t
 Users will have set permissions as to how they can interact with the lists such as adding/removing, editing or just marking completion. 
 
 Notifications can be sent out by email so that users who do not frequent the site will be able to stay up to date with a project. 
+
+Specification:
+3 column to-do list
+<ol>stuff people ask you to do
+work in progress
+stuff thats done</ol>
+
+possibly use pubsub
+when someone marks assignment as done, everyone subscribed to the channel will be notified of completion
