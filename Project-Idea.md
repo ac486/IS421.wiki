@@ -13,5 +13,5 @@ Notifications can be sent out by email so that users who do not frequent the sit
 <li>work in progress</li>
 <li>stuff thats done</li></ol>
 
-Use pubsub:
-when someone marks assignment as done, everyone subscribed to the channel will be notified of completion
+Use pubsub:<br>
+When someone marks assignment as done, everyone subscribed to the channel will be notified of completion
