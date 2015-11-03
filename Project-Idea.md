@@ -7,7 +7,7 @@ Users will have set permissions as to how they can interact with the lists such 
 
 Notifications can be sent out by email so that users who do not frequent the site will be able to stay up to date with a project. 
 
-<h3>Specifications:</h3>
+<h3>Requirements:</h3>
 3 column to-do list:
 <ol><li>List of tasks assigned by team members</li>
 <li>List of work in progress</li>
