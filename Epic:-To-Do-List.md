@@ -9,6 +9,9 @@ A user will be able to create a new group in which they can invite other users t
 <li>As a user, I can mark tasks as complete so that the rest of the group knows it is done</li></ul>
 <h4>Permissions</h4>
 Users will have set permissions as to how they can interact with the lists such as adding/removing, editing or just marking completion. 
+<ul><li>As a group owner, I will be the admin for the project so that I can control user permissions</li>
+<li>As a project admin, I can grant users the right to add or delete tasks or to modify a tasks completion status</li>
+<li>As a project admin, I can grant other users as project admins</li></ul>
 <h4>Notifications</h4>
 Notifications can be sent out by email so that users who do not frequent the site will be able to stay up to date with a project. 
 
