@@ -6,7 +6,7 @@ A user will be able to create a new group in which they can invite other users t
 <li>As a user, I can add tasksto the to-do lists for the group to work on</li>
 <li>As a user, I can create a new list to add tasks so that multiple tasks can be grouped and organized can be organized</li>
 <li>As a user, I can mark tasks as 'in progress' so that the rest of the group knows I am working on it</li>
-<li>As a user, I can mark tasks as complete so that the rest of the group knows it is done</li>
+<li>As a user, I can mark tasks as complete so that the rest of the group knows it is done</li></ul>
 <h4>Permissions</h4>
 Users will have set permissions as to how they can interact with the lists such as adding/removing, editing or just marking completion. 
 <h4>Notifications</h4>
