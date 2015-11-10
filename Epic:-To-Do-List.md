@@ -1,6 +1,6 @@
 <h1>To-Do List</h1>
 Our project idea will be a reminder/to-do list system. This will be similar to trello but more organized and team oriented. 
-
+<h3>Group/Team system</h3>
 A user will be able to create a new group in which they can invite other users to join. The groups will be able to share reminders and to-do lists to get a certain project/task done. There will be owners of lists and contributors who can modify the list. 
 
 Users will have set permissions as to how they can interact with the lists such as adding/removing, editing or just marking completion. 
