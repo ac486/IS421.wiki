@@ -8,7 +8,7 @@ Scenario: Site visit<br>
 Given that the user types in the site address correctly he/she will be created be greeted by the general homepage in which he/she may choose to either log in or register for an account
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/home.png?raw=true) 
+![](https://github.com/ac486/IS421/blob/master/public/screenshots/home.png?raw=true) 
 
 <h1>Flowchart</h1>
 ![](https://github.com/ac486/IS421/blob/master/public/flows/Generalflowchart.jpg?raw=true)
