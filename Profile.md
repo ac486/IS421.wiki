@@ -17,4 +17,4 @@ Scenario 3: Administrative Change<br>
 Given that the admin has taken over the users account remotely and in the event that they are troubleshooting a user account, he or she may be able to edit the users information for them with the profile button. This can still be done through the admin's side with the registered users list. 
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/profile.png?raw=true)
+![](https://github.com/ac486/IS421/blob/master/public/screenshots/profile.png?raw=true)
