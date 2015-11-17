@@ -8,4 +8,4 @@ Scenario 1: Successful Signon<br>
 Given that the user inputs the correct username and password. When the user clicks on “sign in,” the website will bring the user to the dashboard of his/her account
 
 <h1>Wireframe</h1>
-![](https://github.com/ac486/IS421/blob/master/v2/public/screenshots/dashboard.png?raw=true)
+![](https://github.com/ac486/IS421/blob/master/screenshots/dashboard.png?raw=true)
