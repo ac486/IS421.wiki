@@ -13,4 +13,4 @@ Given that the user inputs the correct username and password, when the user clic
 ![](https://github.com/ac486/IS421/blob/master/screenshoots/lastproject-2.png?raw=true)
 
 <h1>Flow Chart</h1>
-![](https://github.com/ac486/IS421/blob/master/public/flows/Login.jpg)
+![](https://github.com/ac486/IS421/blob/master/flowcharts/Login.png?raw=true)
