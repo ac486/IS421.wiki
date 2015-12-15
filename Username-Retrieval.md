@@ -12,4 +12,4 @@ Given that the user has an account and he/she cannot remember their username, wh
 ![](https://github.com/ac486/IS421/blob/master/screenshoots/lastproject-4.png?raw=true)
 
 <h1>Flowchart</h1>
-![](https://github.com/ac486/IS421/blob/master/public/flows/ForgotUsername.jpg?raw=true)
+![](https://github.com/ac486/IS421/blob/master/flowcharts/ForgotUsername.png?raw=true)
