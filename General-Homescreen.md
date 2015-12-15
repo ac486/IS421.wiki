@@ -11,4 +11,4 @@ Given that the user types in the site address correctly he/she will be created b
 ![](https://github.com/ac486/IS421/blob/master/public/screenshots/home.png?raw=true) 
 
 <h1>Flowchart</h1>
-![](https://github.com/ac486/IS421/blob/master/public/flows/Generalflowchart.jpg?raw=true)
+![](https://github.com/ac486/IS421/blob/master/flowcharts/Generalflowchart.png?raw=true)
