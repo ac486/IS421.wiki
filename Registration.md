@@ -12,5 +12,5 @@ Given that the user has no account and he/she has an email account, then when th
 ![](https://github.com/ac486/IS421/blob/master/screenshoots/lastproject-5.png?raw=true)
 
 <h1>Flow Chart</h1>
-![](https://github.com/ac486/IS421/blob/master/flowcharts/Registration.pdf)
+![](https://github.com/ac486/IS421/blob/master/flowcharts/Registration.png?raw=true)
 
